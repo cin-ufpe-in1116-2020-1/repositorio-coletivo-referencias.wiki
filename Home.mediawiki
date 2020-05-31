@@ -62,7 +62,7 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ====Busca A*====
 
-* * [https://thecodingtrain.com/CodingChallenges/051.1-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 1]
+* [https://thecodingtrain.com/CodingChallenges/051.1-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 1]
 
 * [https://thecodingtrain.com/CodingChallenges/051.2-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 2]
 
@@ -72,26 +72,32 @@ Nesta Seção, ficam as referências para o conteúdo
 
 =Referências para atividades=
 
+==Escrevendo na Wiki==
+
+* [https://help.github.com/en/github/building-a-strong-community/documenting-your-project-with-wikis [Site] GitHub: Documenting your project with wikis]
+
+* [https://www.mediawiki.org/wiki/Help:Formatting/pt-br [Site] Referência para editar a Wiki]
+
 ==Aprendendo Python==
 
 * [https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6 [Youtube Playlist] Curso de Python 3 - Mundo 1: Fundamentos]
 
-==Wikipedia API==
+==Usando a Wikipedia API==
 
-* [https://towardsdatascience.com/wikipedia-api-for-python-241cfae09f1c Wikipedia API for Python]
-
-* [https://stackabuse.com/getting-started-with-pythons-wikipedia-api/ Getting Started with Python's Wikipedia API]
+* [https://stackabuse.com/getting-started-with-pythons-wikipedia-api/ [Site] Getting Started with Python's Wikipedia API]
 
 * [https://thecodingtrain.com/CodingChallenges/075-wikipedia-api.html [Site] Coding Train - Coding Challenge #75] - exemplo em JavaScript
 
+* [https://towardsdatascience.com/wikipedia-api-for-python-241cfae09f1c [Medium] Wikipedia API for Python]
+
 ==Projeto==
 
-* [http://ai.berkeley.edu/project_overview.html Projeto do PacMan (em Python 2.70)]
+* [http://ai.berkeley.edu/project_overview.html [Site] Projeto do PacMan (em Python 2.70)]
 
-* [http://ai.berkeley.edu/home.html Materiais da disciplina CS188x da Berkeley University]
-
-* [https://github.com/jspacco/pac3man Port do Pacman da Berkeley para Python 3]
+* [https://github.com/jspacco/pac3man [Site] Port do Pacman da Berkeley para Python 3]
 
 =Miscelâneas=
 
 * [https://www.youtube.com/watch?v=lFIIpCbb6Do&list=PLxI8Can9yAHfY4b6dAzpH5_Z-gz4wM-Jq [Youtube Playlist] UNIVESP Profa. Renata Wassermann - Curso Engenharia da Computação - Inteligência Artificial]
+
+* [http://ai.berkeley.edu/home.html [Site] Materiais da disciplina CS188x da Berkeley University]
