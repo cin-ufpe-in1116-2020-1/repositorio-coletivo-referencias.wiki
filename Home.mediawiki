@@ -8,7 +8,7 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ==Arquitetura de Agentes Inteligentes==
 
-[https://hackernoon.com/rational-agents-for-artificial-intelligence-caf94af2cec5 Rational Agents for Artificial Intelligence]
+[https://hackernoon.com/rational-agents-for-artificial-intelligence-caf94af2cec5 Post: Rational Agents for Artificial Intelligence]
 
 ==Resolução de Problemas por meio de Busca==
 
