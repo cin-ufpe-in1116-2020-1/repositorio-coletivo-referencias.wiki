@@ -1,0 +1,55 @@
+Esta é a wiki que será usada como repositório coletivo de referências sobre Agentes Inteligentes para turma de 2020.1
+
+=Introdução aos Agentes Inteligentes=
+
+Nesta Seção, ficam as referências para o conteúdo
+
+==Introdução: Inteligência Artificial==
+
+==Arquitetura de Agentes Inteligentes==
+
+==Resolução de Problemas por meio de Busca==
+
+===Busca Não-informada===
+
+====Busca em Largura====
+
+====Busca em Profundidade====
+
+====Busca de Custo Uniforme====
+
+===Busca Informada ou Heurística===
+
+====Busca Gulosa do Melhor Primeiro====
+
+====Busca A*====
+
+==Raciocínio e Representação do Conhecimento==
+
+=Ferramentas e Plataformas=
+
+==Google Classroom==
+Código do Classroom: '''hf5m6wx'''
+
+[https://classroom.google.com/u/1/c/NjI2NDE0NTc2OTRa Link da Sala]
+
+==Slack==
+[https://join.slack.com/t/in1116-iai-2020-1/shared_invite/zt-eisr2cit-DDWel8CmVExawMtLsRhfmw Convite para o Slack da disciplina]
+
+==Google Meet==
+
+[https://meet.google.com/lookup/h5wqhf4fl7?authuser=1&hs=179 Sala do Google Meet]
+
+==GitHub Classroom==
+
+==Jupyter==
+
+=Referências sobre o projeto=
+
+[http://ai.berkeley.edu/project_overview.html Projeto do PacMan (em Python 2.70)]
+
+[http://ai.berkeley.edu/home.html Materiais da disciplina CS188x da Berkeley University]
+
+[https://github.com/jspacco/pac3man Port do Pacman para Python 3]
+
+=Miscelâneas=
