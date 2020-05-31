@@ -50,6 +50,6 @@ Código do Classroom: '''hf5m6wx'''
 
 [http://ai.berkeley.edu/home.html Materiais da disciplina CS188x da Berkeley University]
 
-[https://github.com/jspacco/pac3man Port do Pacman para Python 3]
+[https://github.com/jspacco/pac3man Port do Pacman da Berkeley para Python 3]
 
 =Miscelâneas=
