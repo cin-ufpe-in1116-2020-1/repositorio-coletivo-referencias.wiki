@@ -20,6 +20,9 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ====Busca em Largura====
 
+[https://www.youtube.com/watch?v=s-CYnVz-uh4 [Youtube] MIT OpenCourseWare - 13. Breadth-First Search (BFS)]
+
+
 ====Busca em Profundidade====
 
 ====Busca de Custo Uniforme====
@@ -50,7 +53,15 @@ Código do Classroom: '''hf5m6wx'''
 
 ==Jupyter==
 
-=Referências sobre o projeto=
+=Referências para atividades=
+
+==Wikipedia API em Python==
+
+[https://towardsdatascience.com/wikipedia-api-for-python-241cfae09f1c Wikipedia API for Python]
+
+[https://stackabuse.com/getting-started-with-pythons-wikipedia-api/ Getting Started with Python's Wikipedia API]
+
+==Projeto==
 
 [http://ai.berkeley.edu/project_overview.html Projeto do PacMan (em Python 2.70)]
 
