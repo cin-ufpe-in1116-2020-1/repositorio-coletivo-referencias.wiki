@@ -20,8 +20,15 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ====Busca em Largura====
 
-[https://www.youtube.com/watch?v=s-CYnVz-uh4 [Youtube] MIT OpenCourseWare - 13. Breadth-First Search (BFS)]
+[https://www.youtube.com/watch?v=piBq7VD0ZSo [Youtube] Coding Train - Coding Challenge #68.1: Breadth-First Search Part 1]
 
+[https://www.youtube.com/watch?v=-he67EEM6z0 [Youtube] Coding Train - Coding Challenge #68.2: Breadth-First Search Part 2]
+
+[https://thecodingtrain.com/CodingChallenges/068.1-bfs-kevin-bacon.html [Site] Breadth-First Search Part 1 - Coding Challenge #68.1 · The Coding Train]
+
+[https://thecodingtrain.com/CodingChallenges/068.2-bfs-kevin-bacon.html [Site] Breadth-First Search Part 2 - Coding Challenge #68.2 · The Coding Train]
+
+[https://www.youtube.com/watch?v=s-CYnVz-uh4 [Youtube] MIT OpenCourseWare - 13. Breadth-First Search (BFS)]
 
 ====Busca em Profundidade====
 
@@ -55,11 +62,13 @@ Código do Classroom: '''hf5m6wx'''
 
 =Referências para atividades=
 
-==Wikipedia API em Python==
+==Wikipedia API==
 
 [https://towardsdatascience.com/wikipedia-api-for-python-241cfae09f1c Wikipedia API for Python]
 
 [https://stackabuse.com/getting-started-with-pythons-wikipedia-api/ Getting Started with Python's Wikipedia API]
+
+[https://thecodingtrain.com/CodingChallenges/075-wikipedia-api.html [Site] Coding Train - Coding Challenge #75] - exemplo em JavaScript
 
 ==Projeto==
 
