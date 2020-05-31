@@ -8,7 +8,9 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ==Arquitetura de Agentes Inteligentes==
 
-[https://hackernoon.com/rational-agents-for-artificial-intelligence-caf94af2cec5 Post: Rational Agents for Artificial Intelligence]
+[https://hackernoon.com/rational-agents-for-artificial-intelligence-caf94af2cec5 [Medium] Rational Agents for Artificial Intelligence]
+
+[https://www.youtube.com/watch?v=yE62Zwhmzi8 [Youtube] DeepMind - The Role of Multi-Agent Learning in Artificial Intelligence Research]
 
 ==Resolução de Problemas por meio de Busca==
 
