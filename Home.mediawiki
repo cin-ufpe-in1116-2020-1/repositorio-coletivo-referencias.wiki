@@ -25,6 +25,7 @@ Nesta Seção, ficam as referências para o conteúdo
 ==Introdução: Inteligência Artificial==
 
 [https://youtu.be/ccZ2pyr3YDw [Youtube] Filipe Deschamps - Qual a diferença entre Inteligência Artificial, Machine Learning, Data Science, Deep Learning, etc?]
+[https://www.youtube.com/watch?v=Bcw5YZA-Avw [Youtube] UNIVESP Profa. Renata Wassermann - Inteligência Artificial - Introdução à Inteligência Artificial - Visão Geral da área]
 
 ==Arquitetura de Agentes Inteligentes==
 
@@ -91,3 +92,5 @@ Nesta Seção, ficam as referências para o conteúdo
 [https://github.com/jspacco/pac3man Port do Pacman da Berkeley para Python 3]
 
 =Miscelâneas=
+
+[https://www.youtube.com/watch?v=lFIIpCbb6Do&list=PLxI8Can9yAHfY4b6dAzpH5_Z-gz4wM-Jq [Youtube Playlist] UNIVESP Profa. Renata Wassermann - Curso Engenharia da Computação - Inteligência Artificial]
