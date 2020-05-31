@@ -30,9 +30,9 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ==Arquitetura de Agentes Inteligentes==
 
-[https://hackernoon.com/rational-agents-for-artificial-intelligence-caf94af2cec5 [Medium] Rational Agents for Artificial Intelligence]
+* [https://hackernoon.com/rational-agents-for-artificial-intelligence-caf94af2cec5 [Medium] Rational Agents for Artificial Intelligence]
 
-[https://www.youtube.com/watch?v=yE62Zwhmzi8 [Youtube] DeepMind - The Role of Multi-Agent Learning in Artificial Intelligence Research]
+* [https://www.youtube.com/watch?v=yE62Zwhmzi8 [Youtube] DeepMind - The Role of Multi-Agent Learning in Artificial Intelligence Research]
 
 ==Resolução de Problemas por meio de Busca==
 
@@ -40,19 +40,19 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ====Busca em Largura====
 
-[https://www.youtube.com/watch?v=piBq7VD0ZSo [Youtube] Coding Train - Coding Challenge #68.1: Breadth-First Search Part 1]
+* [https://www.youtube.com/watch?v=piBq7VD0ZSo [Youtube] Coding Train - Coding Challenge #68.1: Breadth-First Search Part 1]
 
-[https://www.youtube.com/watch?v=-he67EEM6z0 [Youtube] Coding Train - Coding Challenge #68.2: Breadth-First Search Part 2]
+* [https://www.youtube.com/watch?v=-he67EEM6z0 [Youtube] Coding Train - Coding Challenge #68.2: Breadth-First Search Part 2]
 
-[https://thecodingtrain.com/CodingChallenges/068.1-bfs-kevin-bacon.html [Site] Breadth-First Search Part 1 - Coding Challenge #68.1 · The Coding Train]
+* [https://thecodingtrain.com/CodingChallenges/068.1-bfs-kevin-bacon.html [Site] Breadth-First Search Part 1 - Coding Challenge #68.1 · The Coding Train]
 
-[https://thecodingtrain.com/CodingChallenges/068.2-bfs-kevin-bacon.html [Site] Breadth-First Search Part 2 - Coding Challenge #68.2 · The Coding Train]
+* [https://thecodingtrain.com/CodingChallenges/068.2-bfs-kevin-bacon.html [Site] Breadth-First Search Part 2 - Coding Challenge #68.2 · The Coding Train]
 
-[https://www.youtube.com/watch?v=s-CYnVz-uh4 [Youtube] MIT OpenCourseWare - 13. Breadth-First Search (BFS)]
+* [https://www.youtube.com/watch?v=s-CYnVz-uh4 [Youtube] MIT OpenCourseWare - 13. Breadth-First Search (BFS)]
 
 ====Busca em Profundidade====
 
-[https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/lecture-14-depth-first-search-dfs-topological-sort/ [Site] MIT OpenCourseWare Lecture 14: Depth-First Search (DFS), Topological Sort]
+* [https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/lecture-14-depth-first-search-dfs-topological-sort/ [Site] MIT OpenCourseWare Lecture 14: Depth-First Search (DFS), Topological Sort]
 
 ====Busca de Custo Uniforme====
 
@@ -62,11 +62,11 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ====Busca A*====
 
-[https://thecodingtrain.com/CodingChallenges/051.1-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 1]
+* * [https://thecodingtrain.com/CodingChallenges/051.1-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 1]
 
-[https://thecodingtrain.com/CodingChallenges/051.2-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 2]
+* [https://thecodingtrain.com/CodingChallenges/051.2-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 2]
 
-[https://thecodingtrain.com/CodingChallenges/051.3-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 3]
+* [https://thecodingtrain.com/CodingChallenges/051.3-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 3]
 
 ==Raciocínio e Representação do Conhecimento==
 
@@ -74,24 +74,24 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ==Aprendendo Python==
 
-[https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6 [Youtube Playlist] Curso de Python 3 - Mundo 1: Fundamentos]
+* [https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6 [Youtube Playlist] Curso de Python 3 - Mundo 1: Fundamentos]
 
 ==Wikipedia API==
 
-[https://towardsdatascience.com/wikipedia-api-for-python-241cfae09f1c Wikipedia API for Python]
+* [https://towardsdatascience.com/wikipedia-api-for-python-241cfae09f1c Wikipedia API for Python]
 
-[https://stackabuse.com/getting-started-with-pythons-wikipedia-api/ Getting Started with Python's Wikipedia API]
+* [https://stackabuse.com/getting-started-with-pythons-wikipedia-api/ Getting Started with Python's Wikipedia API]
 
-[https://thecodingtrain.com/CodingChallenges/075-wikipedia-api.html [Site] Coding Train - Coding Challenge #75] - exemplo em JavaScript
+* [https://thecodingtrain.com/CodingChallenges/075-wikipedia-api.html [Site] Coding Train - Coding Challenge #75] - exemplo em JavaScript
 
 ==Projeto==
 
-[http://ai.berkeley.edu/project_overview.html Projeto do PacMan (em Python 2.70)]
+* [http://ai.berkeley.edu/project_overview.html Projeto do PacMan (em Python 2.70)]
 
-[http://ai.berkeley.edu/home.html Materiais da disciplina CS188x da Berkeley University]
+* [http://ai.berkeley.edu/home.html Materiais da disciplina CS188x da Berkeley University]
 
-[https://github.com/jspacco/pac3man Port do Pacman da Berkeley para Python 3]
+* [https://github.com/jspacco/pac3man Port do Pacman da Berkeley para Python 3]
 
 =Miscelâneas=
 
-[https://www.youtube.com/watch?v=lFIIpCbb6Do&list=PLxI8Can9yAHfY4b6dAzpH5_Z-gz4wM-Jq [Youtube Playlist] UNIVESP Profa. Renata Wassermann - Curso Engenharia da Computação - Inteligência Artificial]
+* [https://www.youtube.com/watch?v=lFIIpCbb6Do&list=PLxI8Can9yAHfY4b6dAzpH5_Z-gz4wM-Jq [Youtube Playlist] UNIVESP Profa. Renata Wassermann - Curso Engenharia da Computação - Inteligência Artificial]
