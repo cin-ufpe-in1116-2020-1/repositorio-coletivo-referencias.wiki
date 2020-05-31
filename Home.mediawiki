@@ -32,6 +32,8 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ====Busca em Profundidade====
 
+[https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/lecture-14-depth-first-search-dfs-topological-sort/ [Site] MIT OpenCourseWare Lecture 14: Depth-First Search (DFS), Topological Sort]
+
 ====Busca de Custo Uniforme====
 
 ===Busca Informada ou Heurística===
