@@ -6,6 +6,8 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ==Introdução: Inteligência Artificial==
 
+[https://youtu.be/ccZ2pyr3YDw [Youtube] Filipe Deschamps - Qual a diferença entre Inteligência Artificial, Machine Learning, Data Science, Deep Learning, etc?]
+
 ==Arquitetura de Agentes Inteligentes==
 
 [https://hackernoon.com/rational-agents-for-artificial-intelligence-caf94af2cec5 [Medium] Rational Agents for Artificial Intelligence]
