@@ -72,7 +72,7 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ===Busca Informada ou Heurística===
 
-* <pre style="color: red">Wikipedia dos Patos de Borracha</pre>
+* <span>Wikipedia dos Patos de Borracha</span>
 
 ====Busca Gulosa do Melhor Primeiro====
 
