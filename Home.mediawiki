@@ -80,7 +80,7 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ==Aprendendo Python==
 
-* [https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6 [Youtube Playlist] Curso de Python 3 - Mundo 1: Fundamentos]
+* [https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6 [Youtube_Playlist] Curso de Python 3 - Mundo 1: Fundamentos]
 
 ==Usando a Wikipedia API==
 
@@ -98,6 +98,6 @@ Nesta Seção, ficam as referências para o conteúdo
 
 =Miscelâneas=
 
-* [https://www.youtube.com/watch?v=lFIIpCbb6Do&list=PLxI8Can9yAHfY4b6dAzpH5_Z-gz4wM-Jq [Youtube Playlist] UNIVESP Profa. Renata Wassermann - Curso Engenharia da Computação - Inteligência Artificial]
+* [https://www.youtube.com/watch?v=lFIIpCbb6Do&list=PLxI8Can9yAHfY4b6dAzpH5_Z-gz4wM-Jq [Youtube_Playlist] UNIVESP Profa. Renata Wassermann - Curso Engenharia da Computação - Inteligência Artificial]
 
 * [http://ai.berkeley.edu/home.html [Site] Materiais da disciplina CS188x da Berkeley University]
