@@ -117,3 +117,10 @@ Nesta Seção, ficam as referências para o conteúdo
 * [https://www.youtube.com/watch?v=lFIIpCbb6Do&list=PLxI8Can9yAHfY4b6dAzpH5_Z-gz4wM-Jq [Youtube_Playlist] UNIVESP Profa. Renata Wassermann - Curso Engenharia da Computação - Inteligência Artificial]
 
 * [http://ai.berkeley.edu/home.html [Site] Materiais da disciplina CS188x da Berkeley University]
+
+=Para organizar=
+
+* GitHub como usar
+* Atividade: aplicações de IA. qual técnica está sendo usada? por que? como?
+* Canvas
+* Referências das edições anteriores 
