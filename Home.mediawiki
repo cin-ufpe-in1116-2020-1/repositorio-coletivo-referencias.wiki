@@ -90,7 +90,7 @@ Nesta Seção, ficam as referências para o conteúdo
 
 * [https://towardsdatascience.com/wikipedia-api-for-python-241cfae09f1c [Medium] Wikipedia API for Python]
 
-==Projeto==
+==Fazendo o Projeto==
 
 * [http://ai.berkeley.edu/project_overview.html [Site] Projeto do PacMan (em Python 2.70)]
 
