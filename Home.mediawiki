@@ -48,6 +48,8 @@ Nesta Seção, ficam as referências para o conteúdo
 
 * [https://www.youtube.com/watch?v=7FSUtSurqA4 [Youtube] Floor Coverage Lab Test | Roomba® | iRobot®]
 
+* <pre style="color: red">AIMA Javascript</pre>
+
 ===Busca Não-informada===
 
 ====Busca em Largura====
@@ -69,6 +71,8 @@ Nesta Seção, ficam as referências para o conteúdo
 ====Busca de Custo Uniforme====
 
 ===Busca Informada ou Heurística===
+
+* <pre style="color: red">Wikipedia dos Patos de Borracha</pre>
 
 ====Busca Gulosa do Melhor Primeiro====
 
