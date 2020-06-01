@@ -78,11 +78,11 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ====Busca A*====
 
-* [https://thecodingtrain.com/CodingChallenges/051.1-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 1]
+* [https://thecodingtrain.com/CodingChallenges/051.1-astar.html |Site| Coding Train - A* Pathfinding Algorithm - Part 1]
 
-* [https://thecodingtrain.com/CodingChallenges/051.2-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 2]
+* [https://thecodingtrain.com/CodingChallenges/051.2-astar.html |Site| Coding Train - A* Pathfinding Algorithm - Part 2]
 
-* [https://thecodingtrain.com/CodingChallenges/051.3-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 3]
+* [https://thecodingtrain.com/CodingChallenges/051.3-astar.html |Site| Coding Train - A* Pathfinding Algorithm - Part 3]
 
 ==Raciocínio e Representação do Conhecimento==
 
