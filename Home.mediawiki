@@ -124,3 +124,4 @@ Nesta Seção, ficam as referências para o conteúdo
 * Atividade: aplicações de IA. qual técnica está sendo usada? por que? como?
 * Canvas
 * Referências das edições anteriores 
+* Precisamos achar um ambiente de competição. Ele precisa ser gráfico, precisar ser interativo, precisa. Temos sugestões. Mas será que a melhor? Precisa permitir competir em grupo. Implementar agentes individuais e multi.
