@@ -19,6 +19,7 @@ Código do Classroom: '''hf5m6wx'''
 ==Jupyter==
 
 ==Wiki do CIn?==
+A wiki do CIn é baseada na MediaWiki, plataforma usada na Wikipedia.
 Vamos usar lá ou aqui?
 [https://wiki.cin.ufpe.br/IN1116-2020-1 wikicin IN1116-2020-1]
 
