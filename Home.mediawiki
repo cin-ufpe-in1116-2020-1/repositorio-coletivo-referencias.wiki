@@ -18,6 +18,10 @@ Código do Classroom: '''hf5m6wx'''
 
 ==Jupyter==
 
+==Wiki do CIn?==
+Vamos usar lá ou aqui?
+[https://wiki.cin.ufpe.br/IN1116-2020-1 wikicin IN1116-2020-1]
+
 =Conteúdo: Introdução aos Agentes Inteligentes=
 
 Nesta Seção, ficam as referências para o conteúdo
