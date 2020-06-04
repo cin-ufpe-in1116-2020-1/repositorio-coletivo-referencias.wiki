@@ -85,11 +85,11 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ====Busca A*====
 
-* [https://thecodingtrain.com/CodingChallenges/051.1-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 1]
+* [https://thecodingtrain.com/CodingChallenges/051.1-astar.html (Site) Coding Train - A* Pathfinding Algorithm - Part 1]
 
-* [https://thecodingtrain.com/CodingChallenges/051.2-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 2]
+* [https://thecodingtrain.com/CodingChallenges/051.2-astar.html (Site) Coding Train - A* Pathfinding Algorithm - Part 2]
 
-* [https://thecodingtrain.com/CodingChallenges/051.3-astar.html [Site] Coding Train - A* Pathfinding Algorithm - Part 3]
+* [https://thecodingtrain.com/CodingChallenges/051.3-astar.html (Site) Coding Train - A* Pathfinding Algorithm - Part 3]
 
 ==Raciocínio e Representação do Conhecimento==
 
@@ -99,23 +99,23 @@ Nesta Seção, ficam as referências para o conteúdo
 
 * [https://help.github.com/en/github/building-a-strong-community/documenting-your-project-with-wikis [Site] GitHub: Documenting your project with wikis]
 
-* [https://www.mediawiki.org/wiki/Help:Formatting/pt-br [Site] Referência para editar a Wiki]
+* [https://www.mediawiki.org/wiki/Help:Formatting/pt-br (Site) Referência para editar a Wiki]
 
 ==Aprendendo Python==
 
-* [https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6 [Youtube_Playlist] Curso de Python 3 - Mundo 1: Fundamentos]
+* [https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6 (Youtube_Playlist) Curso de Python 3 - Mundo 1: Fundamentos]
 
 ==Usando a Wikipedia API==
 
-* [https://stackabuse.com/getting-started-with-pythons-wikipedia-api/ [Site] Getting Started with Python's Wikipedia API]
+* [https://stackabuse.com/getting-started-with-pythons-wikipedia-api/ (Site) Getting Started with Python's Wikipedia API]
 
-* [https://thecodingtrain.com/CodingChallenges/075-wikipedia-api.html [Site] Coding Train - Coding Challenge #75] - exemplo em JavaScript
+* [https://thecodingtrain.com/CodingChallenges/075-wikipedia-api.html (Site) Coding Train - Coding Challenge #75] - exemplo em JavaScript
 
-* [https://towardsdatascience.com/wikipedia-api-for-python-241cfae09f1c [Medium] Wikipedia API for Python]
+* [https://towardsdatascience.com/wikipedia-api-for-python-241cfae09f1c (Medium) Wikipedia API for Python]
 
 ==Fazendo o Projeto==
 
-* [http://ai.berkeley.edu/project_overview.html [Site] Projeto do PacMan (em Python 2.70)]
+* [http://ai.berkeley.edu/project_overview.html (Site) Projeto do PacMan (em Python 2.70)]
 
 * [https://github.com/jspacco/pac3man [Site] Port do Pacman da Berkeley para Python 3]
 
