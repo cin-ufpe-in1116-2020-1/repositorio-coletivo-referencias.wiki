@@ -25,6 +25,8 @@ Vamos usar lá ou aqui?
 
 [https://github.com/cin-ufpe-in1116-2020-1/repositorio-coletivo-referencias/wiki GitHub Wiki]
 
+==PubPub==
+[https://cin-ufpe-agentes-inteligentes.pubpub.org/ PubPub da Disciplina]
 =Conteúdo: Introdução aos Agentes Inteligentes=
 
 Nesta Seção, ficam as referências para o conteúdo
