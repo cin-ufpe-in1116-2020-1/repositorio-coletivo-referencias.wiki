@@ -31,29 +31,29 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ==Introdução: Inteligência Artificial==
 
-* [https://youtu.be/ccZ2pyr3YDw [Youtube] Filipe Deschamps - Qual a diferença entre Inteligência Artificial, Machine Learning, Data Science, Deep Learning, etc?]
+* [https://youtu.be/ccZ2pyr3YDw (Youtube) Filipe Deschamps - Qual a diferença entre Inteligência Artificial, Machine Learning, Data Science, Deep Learning, etc?]
 
-* [https://www.youtube.com/watch?v=Bcw5YZA-Avw [Youtube] UNIVESP Profa. Renata Wassermann - Inteligência Artificial - Introdução à Inteligência Artificial - Visão Geral da área]
+* [https://www.youtube.com/watch?v=Bcw5YZA-Avw (Youtube) UNIVESP Profa. Renata Wassermann - Inteligência Artificial - Introdução à Inteligência Artificial - Visão Geral da área]
 
-* [https://www.youtube.com/watch?v=7QCepggAQNs [Youtube] Dialogos na USP - Inteligencia Artificial (Bloco 1)]
+* [https://www.youtube.com/watch?v=7QCepggAQNs (Youtube) Dialogos na USP - Inteligencia Artificial (Bloco 1)]
 
-* [https://www.youtube.com/watch?v=v9w5dl_b_Wo [Youtube] Dialogos na USP - Inteligencia Artificial (Bloco 2)]
+* [https://www.youtube.com/watch?v=v9w5dl_b_Wo (Youtube) Dialogos na USP - Inteligencia Artificial (Bloco 2)]
 
-* [https://www.youtube.com/watch?v=W95YlM5-iPk [Youtube] Discovery Brasil - Inteligência Artificial - IBM]
+* [https://www.youtube.com/watch?v=W95YlM5-iPk (Youtube) Discovery Brasil - Inteligência Artificial - IBM]
 
-* [https://www.youtube.com/watch?v=CRy2g_-SqKY [Youtube] Nerdologia - Ultron e a revolução da inteligência artificial]
+* [https://www.youtube.com/watch?v=CRy2g_-SqKY (Youtube) Nerdologia - Ultron e a revolução da inteligência artificial]
 
-* [https://www.youtube.com/watch?v=OEo14_iw7ho [Youtube] Nerdologia - Robôs vão tomar o seu emprego? Automatização do trabalho]
+* [https://www.youtube.com/watch?v=OEo14_iw7ho (Youtube) Nerdologia - Robôs vão tomar o seu emprego? Automatização do trabalho]
 
 ==Arquitetura de Agentes Inteligentes==
 
 * [https://hackernoon.com/rational-agents-for-artificial-intelligence-caf94af2cec5 [Medium] Rational Agents for Artificial Intelligence]
 
-* [https://www.youtube.com/watch?v=yE62Zwhmzi8 [Youtube] DeepMind - The Role of Multi-Agent Learning in Artificial Intelligence Research]
+* [https://www.youtube.com/watch?v=yE62Zwhmzi8 (Youtube) DeepMind - The Role of Multi-Agent Learning in Artificial Intelligence Research]
 
 ==Resolução de Problemas por meio de Busca==
 
-* [https://www.youtube.com/watch?v=7FSUtSurqA4 [Youtube] Floor Coverage Lab Test | Roomba® | iRobot®]
+* [https://www.youtube.com/watch?v=7FSUtSurqA4 (Youtube) Floor Coverage Lab Test | Roomba® | iRobot®]
 
 * <pre style="color: red">AIMA Javascript</pre>
 
@@ -61,19 +61,19 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ====Busca em Largura====
 
-* [https://www.youtube.com/watch?v=piBq7VD0ZSo [Youtube] Coding Train - Coding Challenge #68.1: Breadth-First Search Part 1]
+* [https://www.youtube.com/watch?v=piBq7VD0ZSo (Youtube) Coding Train - Coding Challenge #68.1: Breadth-First Search Part 1]
 
-* [https://www.youtube.com/watch?v=-he67EEM6z0 [Youtube] Coding Train - Coding Challenge #68.2: Breadth-First Search Part 2]
+* [https://www.youtube.com/watch?v=-he67EEM6z0 (Youtube) Coding Train - Coding Challenge #68.2: Breadth-First Search Part 2]
 
-* [https://thecodingtrain.com/CodingChallenges/068.1-bfs-kevin-bacon.html [Site] Breadth-First Search Part 1 - Coding Challenge #68.1 · The Coding Train]
+* [https://thecodingtrain.com/CodingChallenges/068.1-bfs-kevin-bacon.html (Site) Breadth-First Search Part 1 - Coding Challenge #68.1 · The Coding Train]
 
-* [https://thecodingtrain.com/CodingChallenges/068.2-bfs-kevin-bacon.html [Site] Breadth-First Search Part 2 - Coding Challenge #68.2 · The Coding Train]
+* [https://thecodingtrain.com/CodingChallenges/068.2-bfs-kevin-bacon.html (Site) Breadth-First Search Part 2 - Coding Challenge #68.2 · The Coding Train]
 
-* [https://www.youtube.com/watch?v=s-CYnVz-uh4 [Youtube] MIT OpenCourseWare - 13. Breadth-First Search (BFS)]
+* [https://www.youtube.com/watch?v=s-CYnVz-uh4 (Youtube) MIT OpenCourseWare - 13. Breadth-First Search (BFS)]
 
 ====Busca em Profundidade====
 
-* [https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/lecture-14-depth-first-search-dfs-topological-sort/ [Site] MIT OpenCourseWare Lecture 14: Depth-First Search (DFS), Topological Sort]
+* [https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/lecture-14-depth-first-search-dfs-topological-sort/ (Site) MIT OpenCourseWare Lecture 14: Depth-First Search (DFS), Topological Sort]
 
 ====Busca de Custo Uniforme====
 
@@ -97,7 +97,7 @@ Nesta Seção, ficam as referências para o conteúdo
 
 ==Escrevendo na Wiki==
 
-* [https://help.github.com/en/github/building-a-strong-community/documenting-your-project-with-wikis [Site] GitHub: Documenting your project with wikis]
+* [https://help.github.com/en/github/building-a-strong-community/documenting-your-project-with-wikis (Site) GitHub: Documenting your project with wikis]
 
 * [https://www.mediawiki.org/wiki/Help:Formatting/pt-br (Site) Referência para editar a Wiki]
 
@@ -117,13 +117,13 @@ Nesta Seção, ficam as referências para o conteúdo
 
 * [http://ai.berkeley.edu/project_overview.html (Site) Projeto do PacMan (em Python 2.70)]
 
-* [https://github.com/jspacco/pac3man [Site] Port do Pacman da Berkeley para Python 3]
+* [https://github.com/jspacco/pac3man (Site) Port do Pacman da Berkeley para Python 3]
 
 =Miscelâneas=
 
-* [https://www.youtube.com/watch?v=lFIIpCbb6Do&list=PLxI8Can9yAHfY4b6dAzpH5_Z-gz4wM-Jq [Youtube_Playlist] UNIVESP Profa. Renata Wassermann - Curso Engenharia da Computação - Inteligência Artificial]
+* [https://www.youtube.com/watch?v=lFIIpCbb6Do&list=PLxI8Can9yAHfY4b6dAzpH5_Z-gz4wM-Jq (Youtube_Playlist) UNIVESP Profa. Renata Wassermann - Curso Engenharia da Computação - Inteligência Artificial]
 
-* [http://ai.berkeley.edu/home.html [Site] Materiais da disciplina CS188x da Berkeley University]
+* [http://ai.berkeley.edu/home.html (Site) Materiais da disciplina CS188x da Berkeley University]
 
 =Para organizar=
 
