@@ -127,10 +127,3 @@ Nesta Seção, ficam as referências para o conteúdo
 
 * [http://ai.berkeley.edu/home.html (Site) Materiais da disciplina CS188x da Berkeley University]
 
-=Para organizar=
-
-* GitHub como usar
-* Atividade: aplicações de IA. qual técnica está sendo usada? por que? como?
-* Canvas
-* Referências das edições anteriores 
-* Precisamos achar um ambiente de competição. Ele precisa ser gráfico, precisar ser interativo, precisa. Temos sugestões. Mas será que a melhor? Precisa permitir competir em grupo. Implementar agentes individuais e multi.
