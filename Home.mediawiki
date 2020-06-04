@@ -127,3 +127,5 @@ Nesta Seção, ficam as referências para o conteúdo
 
 * [http://ai.berkeley.edu/home.html (Site) Materiais da disciplina CS188x da Berkeley University]
 
+* [http://horizontes.sbc.org.br/index.php/2020/05/23/principios-educacao-online/ Princípios da Educação Online]
+
