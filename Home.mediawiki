@@ -16,6 +16,11 @@ Código do Classroom: '''hf5m6wx'''
 
 ==GitHub Classroom==
 
+[https://github.com/cin-ufpe-in1116-2020-1 GitHub Organization: CIn-UFPE - Introdução aos Agentes Inteligentes - 2020.1
+]
+
+[https://classroom.github.com/classrooms/65828560-cin-ufpe-introducao-aos-agentes-inteligentes-2020-1-classroom-1 Convite para GitHub Classroom]
+
 ==Jupyter==
 
 ==Wiki==
