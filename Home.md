@@ -1,6 +1,5 @@
 Wiki que será usada como repositório coletivo de referências sobre Agentes Inteligentes para turma de 2020.1
 # Introdução aos Agentes Inteligentes <!-- omit in toc -->
-## Conteúdo <!-- omit in toc -->
 
 - [Ferramentas e Plataformas](#ferramentas-e-plataformas)
   - [Google Classroom](#google-classroom)
@@ -10,7 +9,7 @@ Wiki que será usada como repositório coletivo de referências sobre Agentes In
   - [Jupyter](#jupyter)
   - [Wiki](#wiki)
   - [PubPub](#pubpub)
-- [Conteúdo](#conteúdo)
+- [Conteúdo da Disciplina](#conteúdo-da-disciplina)
   - [Introdução: Inteligência Artificial](#introdução-inteligência-artificial)
   - [Arquitetura de Agentes Inteligentes](#arquitetura-de-agentes-inteligentes)
   - [Resolução de Problemas por meio de Busca](#resolução-de-problemas-por-meio-de-busca)
@@ -22,6 +21,7 @@ Wiki que será usada como repositório coletivo de referências sobre Agentes In
       - [Busca Gulosa do Melhor Primeiro](#busca-gulosa-do-melhor-primeiro)
       - [Busca A*](#busca-a)
   - [Raciocínio e Representação do Conhecimento](#raciocínio-e-representação-do-conhecimento)
+  - [Sistemas Multiagentes](#sistemas-multiagentes)
 - [Referências para atividades](#referências-para-atividades)
   - [Escrevendo na Wiki](#escrevendo-na-wiki)
   - [Aprendendo Python](#aprendendo-python)
@@ -60,7 +60,7 @@ Código do Classroom: `hf5m6wx`
 ### PubPub
 * [PubPub da Disciplina](https://cin-ufpe-agentes-inteligentes.pubpub.org/)
 
-## Conteúdo
+## Conteúdo da Disciplina
 
 ### Introdução: Inteligência Artificial
 
@@ -111,6 +111,8 @@ Código do Classroom: `hf5m6wx`
 ### Raciocínio e Representação do Conhecimento
 
 - [ ] Item
+
+### Sistemas Multiagentes
 
 ## Referências para atividades
 
