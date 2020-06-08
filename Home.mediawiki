@@ -21,6 +21,8 @@ Código do Classroom: '''hf5m6wx'''
 
 [https://classroom.github.com/classrooms/65828560-cin-ufpe-introducao-aos-agentes-inteligentes-2020-1-classroom-1 Convite para GitHub Classroom]
 
+[https://classroom.github.com/help/student-experience-replit Submetendo a resposta usando o Repl.it]
+
 ==Jupyter==
 
 ==Wiki==
