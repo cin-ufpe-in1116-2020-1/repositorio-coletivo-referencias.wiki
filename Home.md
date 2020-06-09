@@ -25,6 +25,7 @@ Wiki que será usada como repositório coletivo de referências sobre Agentes In
 - [Referências para atividades](#referências-para-atividades)
   - [Escrevendo na Wiki](#escrevendo-na-wiki)
   - [Aprendendo Python](#aprendendo-python)
+  - [Aprendendo Git e Github](#aprendendo-git-e-github)
   - [Usando a Wikipedia API](#usando-a-wikipedia-api)
   - [Fazendo o Projeto](#fazendo-o-projeto)
 - [Miscelâneas](#miscelâneas)
@@ -124,6 +125,10 @@ Código do Classroom: `hf5m6wx`
 ### Aprendendo Python
 
 * [(Youtube_Playlist) Curso de Python 3 - Mundo 1: Fundamentos](https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6)
+
+### Aprendendo Git e Github
+
+* [(Curso_Udemy) Curso Gratuito de Git e Github para Iniciantes](https://www.udemy.com/course/git-e-github-para-iniciantes/)
 
 ### Usando a Wikipedia API
 
