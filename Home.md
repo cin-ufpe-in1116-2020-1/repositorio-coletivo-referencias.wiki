@@ -125,7 +125,7 @@ Código do Classroom: `hf5m6wx`
 ### Aprendendo Python
 
 * [(Youtube_Playlist) Curso de Python 3 - Mundo 1: Fundamentos](https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6)
-* [Python 3 in one pic](https://www.reddit.com/r/Python/comments/gzila7/python_3_in_one_pic/)
+* [(Imagem) Python 3 in one pic](https://www.reddit.com/r/Python/comments/gzila7/python_3_in_one_pic/)
 
 ### Aprendendo Git e Github
 
