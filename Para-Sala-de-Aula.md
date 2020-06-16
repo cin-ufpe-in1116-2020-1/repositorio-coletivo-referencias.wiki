@@ -14,4 +14,10 @@
 
 * [Convite para o Assignment: Hello World (GitHub Classroom)](https://classroom.github.com/a/w85Rvsnk)
 
+## 16 de junho de 2020 (terça-feira)
+
+* [Mentimeter: Agentes Inteligentes](https://www.menti.com/nhw9uo8rnu)
+* [Wooclap: Agentes Inteligentes](https://www.wooclap.com/JHCQMT)
+* [Jamboard: Agentes Inteligentes](https://jamboard.google.com/d/1qAMfx-Qtn3e6VJ74gSdSU0y7IxrkQlVwhR87tXM0oNc/edit?usp=sharing)
+
 
