@@ -18,6 +18,9 @@
 
 * [Mentimeter: Agentes Inteligentes](https://www.menti.com/nhw9uo8rnu)
 * [Wooclap: Agentes Inteligentes](https://www.wooclap.com/JHCQMT)
+
+
+## 18 de junho de 2020 (quinta-feira)
 * [Jamboard: Agentes Inteligentes](https://jamboard.google.com/d/1qAMfx-Qtn3e6VJ74gSdSU0y7IxrkQlVwhR87tXM0oNc/edit?usp=sharing)
 
 
