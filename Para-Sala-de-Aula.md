@@ -22,5 +22,5 @@
 
 ## 18 de junho de 2020 (quinta-feira)
 * [Jamboard: Agentes Inteligentes](https://jamboard.google.com/d/1qAMfx-Qtn3e6VJ74gSdSU0y7IxrkQlVwhR87tXM0oNc/edit?usp=sharing)
-
+* [Docs: Referências Agentes Inteligentes](https://docs.google.com/document/d/1mdu94YHVOUjatXuTvztEamX3bi72mgs9JffZLHJfrYI/edit?usp=sharing)
 
