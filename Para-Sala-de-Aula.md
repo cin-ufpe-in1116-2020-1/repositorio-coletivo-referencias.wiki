@@ -26,7 +26,7 @@
 
 ## 23 de junho de 2020 (terça-feira)
 * [Download do Processing](https://processing.org/download/)
-* [Chapter 6: Autonomous Agents do livro Nature of Code por Daniel Shiffman](https://natureofcode.com/book/chapter-6-autonomous-agents/)
+* [Capítulo 6 do livro Nature of Code por Daniel Shiffman](https://natureofcode.com/book/chapter-6-autonomous-agents/)
 * [Nature of Code in Python](https://github.com/nature-of-code/noc-examples-python)
 * [Repositório para Exercício](https://github.com/cin-ufpe-in1116-2020-1/nature-of-code-agents)
 
