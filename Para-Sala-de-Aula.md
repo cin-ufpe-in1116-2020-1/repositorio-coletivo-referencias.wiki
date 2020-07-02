@@ -30,3 +30,6 @@
 * [Nature of Code in Python](https://github.com/nature-of-code/noc-examples-python)
 * [Repositório para Exercício](https://github.com/cin-ufpe-in1116-2020-1/nature-of-code-agents)
 
+## 2 de julho de 2020 (quinta-feira)
+* [Formulário para Avaliação da Atividade 03](https://forms.gle/jtoQehoxjrmGXmKC6)
+
