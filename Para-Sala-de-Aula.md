@@ -33,3 +33,8 @@
 ## 2 de julho de 2020 (quinta-feira)
 * [Formulário para Avaliação da Atividade 03](https://forms.gle/jtoQehoxjrmGXmKC6)
 
+## 7 de julho de 2020 (terça-feira)
+* [Colagem projetos da Atividade 03](https://docs.google.com/presentation/d/1g3QA3F4Fda57RPRUZh-gxDVmrCI5M49r6_8W76f2skU/edit?usp=sharing)
+* [Documento para pesquisa dos elementos de um Problema de Busca](https://docs.google.com/document/d/1eK9J6SUIBSKqgTZU6IUQMYWUomjiCUBH-rDFusDuqLs/edit?usp=sharing)
+
+
