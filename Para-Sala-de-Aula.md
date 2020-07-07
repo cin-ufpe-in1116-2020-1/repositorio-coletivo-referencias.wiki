@@ -37,5 +37,5 @@
 * [Colagem projetos da Atividade 03](https://docs.google.com/presentation/d/1g3QA3F4Fda57RPRUZh-gxDVmrCI5M49r6_8W76f2skU/edit?usp=sharing)
 * [Inspirações de Canvas](https://www.pinterest.com/filipecalegario/canvas/)
 * [Documento para pesquisa dos elementos de um Problema de Busca](https://docs.google.com/document/d/1eK9J6SUIBSKqgTZU6IUQMYWUomjiCUBH-rDFusDuqLs/edit?usp=sharing)
-
+* [Jamboard para construção coletiva do canvas](https://jamboard.google.com/d/14Ee9udESdDGGUH8_dJpW_WVvZhhbMIe4YIbAthUEkQQ/edit?usp=sharing)
 
