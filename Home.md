@@ -81,7 +81,8 @@ Código do Classroom: `hf5m6wx`
 ### Resolução de Problemas por meio de Busca
 
 * [(Youtube) Floor Coverage Lab Test | Roomba® | iRobot®](https://www.youtube.com/watch?v=7FSUtSurqA4) 
-* - [ ] AIMA Javascript
+* [(Youtube) UNIVESP Profa. Renata Wassermann - Inteligência Artificial - Resolução de Problemas através de Busca](https://www.youtube.com/watch?v=42uCagWoVeM&list=PLxI8Can9yAHfY4b6dAzpH5_Z-gz4wM-Jq&index=3)
+* [(Site Interativo) AIMA Javascript - Solving Problems by Searching](http://aimacode.github.io/aima-javascript/3-Solving-Problems-By-Searching/)
 
 #### Busca Não-informada
 
