@@ -84,6 +84,7 @@ Código do Classroom: `hf5m6wx`
 * [(Site Interativo) AIMA Javascript - Solving Problems by Searching](http://aimacode.github.io/aima-javascript/3-Solving-Problems-By-Searching/)
 * [(Site) Ray Toal - Notes on Problem Solving](https://cs.lmu.edu/~ray/notes/problemsolving/)
 * [(Youtube) Floor Coverage Lab Test | Roomba® | iRobot®](https://www.youtube.com/watch?v=7FSUtSurqA4) 
+* [(Wikipedia) Maze generation algorithm](https://en.wikipedia.org/wiki/Maze_generation_algorithm) 
 
 #### Busca Não-informada
 
